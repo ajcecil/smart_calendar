@@ -1,0 +1,4 @@
+pip install requests pillow qrcode[pil] google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+/home/ajcecil/retro_screen/venv/bin/python3 /home/ajcecil/retro_screen/retro_screen.py
+
